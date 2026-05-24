@@ -1,0 +1,356 @@
+{
+  "experimentName": "Experiment 1: Enhanced Multi-Phase Scientific Workflow",
+  "timestamp": "2026-04-17T23:37:56.172Z",
+  "duration": 2384955.4536659997,
+  "concurrentUsers": 20,
+  "ingressController": "traefik",
+  "dataset": "HH211_IQU.hdf5",
+  "runMetadata": {
+    "replicateId": "1",
+    "sessionAffinityDeclared": true,
+    "failoverEnabled": false,
+    "failoverDelayPercent": 50,
+    "datasetDirectory": "$BASE/baseline",
+    "kubeconfigPath": "/Users/lostsk1/idia-carta-k8s/kubeconfig-new",
+    "runLabel": "exp1-traefik-fofalse-r1"
+  },
+  "performance": {
+    "totalActions": 7526,
+    "successfulActions": 7476,
+    "failedActions": 50,
+    "successRate": 99.33563646027106,
+    "averageLatency": 929.1508731477551,
+    "minLatency": 0.30454200017265975,
+    "maxLatency": 120007.444334,
+    "p50Latency": 3.090041999996174,
+    "p95Latency": 91.12749999994412,
+    "p99Latency": 405.9489580001682
+  },
+  "profileDistribution": {
+    "explorers": 7,
+    "analysts": 9,
+    "powerUsers": 4
+  },
+  "operationBreakdown": {
+    "CONNECTION": {
+      "count": 20,
+      "successRate": 100,
+      "avgLatency": 44057.666785249996,
+      "p95Latency": 68723.181458
+    },
+    "FILE_OPEN": {
+      "count": 20,
+      "successRate": 100,
+      "avgLatency": 238.88940614999956,
+      "p95Latency": 290.1303750000079
+    },
+    "SET_CURSOR": {
+      "count": 4475,
+      "successRate": 100,
+      "avgLatency": 2.4662880279324706,
+      "p95Latency": 3.3794579999521375
+    },
+    "GET_FILE_LIST": {
+      "count": 930,
+      "successRate": 100,
+      "avgLatency": 11.280469737634606,
+      "p95Latency": 17.25324999995064
+    },
+    "SPATIAL_PROFILE": {
+      "count": 206,
+      "successRate": 100,
+      "avgLatency": 11.007994315533987,
+      "p95Latency": 16.35866700008046
+    },
+    "SET_REGION": {
+      "count": 438,
+      "successRate": 100,
+      "avgLatency": 13.593926867577789,
+      "p95Latency": 24.283500000019558
+    },
+    "REGION_STATS": {
+      "count": 438,
+      "successRate": 100,
+      "avgLatency": 12.498775301373044,
+      "p95Latency": 21.343542000046
+    },
+    "SPECTRAL_PROFILE": {
+      "count": 193,
+      "successRate": 74.09326424870466,
+      "avgLatency": 31098.691594544056,
+      "p95Latency": 120006.58783300011
+    },
+    "HISTOGRAM": {
+      "count": 130,
+      "successRate": 100,
+      "avgLatency": 14.700613738459428,
+      "p95Latency": 42.968249999918044
+    },
+    "CONTOUR_GENERATION": {
+      "count": 676,
+      "successRate": 100,
+      "avgLatency": 100.11252039793318,
+      "p95Latency": 171.4047919998411
+    }
+  },
+  "phaseAnalysis": {
+    "phase1": {
+      "avgDuration": 621348.7992105001,
+      "totalActions": 3045
+    },
+    "phase2": {
+      "avgDuration": 791307.20479805,
+      "totalActions": 1707
+    },
+    "phase3": {
+      "avgDuration": 616623.6938749001,
+      "totalActions": 2774
+    }
+  },
+  "failover": {
+    "enabled": false,
+    "ingressPodDeleted": false
+  },
+  "userSessionSummary": [
+    {
+      "userId": 1,
+      "userProfile": "explorer",
+      "connectionTime": 6570.583915999998,
+      "fileOpenTime": 284.1889169999995,
+      "totalActions": 491,
+      "successfulActions": 491,
+      "failedActions": 0,
+      "averageActionLatency": 22.787270301423728,
+      "p95ActionLatency": 22.546875,
+      "p99ActionLatency": 116.61220799991861
+    },
+    {
+      "userId": 2,
+      "userProfile": "explorer",
+      "connectionTime": 52346.99125000001,
+      "fileOpenTime": 268.03874999999243,
+      "totalActions": 558,
+      "successfulActions": 558,
+      "failedActions": 0,
+      "averageActionLatency": 102.43643841577307,
+      "p95ActionLatency": 19.547957999864593,
+      "p99ActionLatency": 110.19674999988638
+    },
+    {
+      "userId": 3,
+      "userProfile": "analyst",
+      "connectionTime": 10342.99,
+      "fileOpenTime": 270.83400000000256,
+      "totalActions": 264,
+      "successfulActions": 260,
+      "failedActions": 4,
+      "averageActionLatency": 1877.2098968068158,
+      "p95ActionLatency": 95.16075000003912,
+      "p99ActionLatency": 120005.36833299999
+    },
+    {
+      "userId": 4,
+      "userProfile": "explorer",
+      "connectionTime": 54915.822916,
+      "fileOpenTime": 234.59291700000176,
+      "totalActions": 508,
+      "successfulActions": 508,
+      "failedActions": 0,
+      "averageActionLatency": 115.93493308070903,
+      "p95ActionLatency": 16.109542000107467,
+      "p99ActionLatency": 109.49558400013484
+    },
+    {
+      "userId": 5,
+      "userProfile": "explorer",
+      "connectionTime": 15141.402415999999,
+      "fileOpenTime": 228.03899999999703,
+      "totalActions": 588,
+      "successfulActions": 588,
+      "failedActions": 0,
+      "averageActionLatency": 34.203967372451395,
+      "p95ActionLatency": 15.734292000008281,
+      "p99ActionLatency": 102.06674999999814
+    },
+    {
+      "userId": 6,
+      "userProfile": "power_user",
+      "connectionTime": 56951.64800000001,
+      "fileOpenTime": 290.1303750000079,
+      "totalActions": 236,
+      "successfulActions": 231,
+      "failedActions": 5,
+      "averageActionLatency": 2809.5771596186432,
+      "p95ActionLatency": 169.7912500000093,
+      "p99ActionLatency": 120006.27558399993
+    },
+    {
+      "userId": 7,
+      "userProfile": "analyst",
+      "connectionTime": 19963.584792,
+      "fileOpenTime": 233.92883299999812,
+      "totalActions": 326,
+      "successfulActions": 321,
+      "failedActions": 5,
+      "averageActionLatency": 1921.2885097024578,
+      "p95ActionLatency": 92.08812500024214,
+      "p99ActionLatency": 120004.4073330001
+    },
+    {
+      "userId": 8,
+      "userProfile": "analyst",
+      "connectionTime": 59519.833000000006,
+      "fileOpenTime": 257.9392919999955,
+      "totalActions": 284,
+      "successfulActions": 281,
+      "failedActions": 3,
+      "averageActionLatency": 1498.3644709718344,
+      "p95ActionLatency": 92.53641699999571,
+      "p99ActionLatency": 120005.35033300007
+    },
+    {
+      "userId": 9,
+      "userProfile": "explorer",
+      "connectionTime": 24847.238875,
+      "fileOpenTime": 164.2312499999971,
+      "totalActions": 551,
+      "successfulActions": 551,
+      "failedActions": 0,
+      "averageActionLatency": 54.643520780402135,
+      "p95ActionLatency": 17.25324999995064,
+      "p99ActionLatency": 159.17841599998064
+    },
+    {
+      "userId": 10,
+      "userProfile": "analyst",
+      "connectionTime": 61539.820458,
+      "fileOpenTime": 178.85241599999426,
+      "totalActions": 322,
+      "successfulActions": 318,
+      "failedActions": 4,
+      "averageActionLatency": 1701.458616711183,
+      "p95ActionLatency": 93.24308399995789,
+      "p99ActionLatency": 120003.85833399999
+    },
+    {
+      "userId": 11,
+      "userProfile": "analyst",
+      "connectionTime": 30583.374832999998,
+      "fileOpenTime": 218.49804099999892,
+      "totalActions": 363,
+      "successfulActions": 361,
+      "failedActions": 2,
+      "averageActionLatency": 763.2381775482104,
+      "p95ActionLatency": 91.3722500000149,
+      "p99ActionLatency": 218.49804099999892
+    },
+    {
+      "userId": 12,
+      "userProfile": "analyst",
+      "connectionTime": 64129.87566600001,
+      "fileOpenTime": 280.35633300000336,
+      "totalActions": 317,
+      "successfulActions": 314,
+      "failedActions": 3,
+      "averageActionLatency": 1355.771557542577,
+      "p95ActionLatency": 91.94308299990371,
+      "p99ActionLatency": 64129.87566600001
+    },
+    {
+      "userId": 13,
+      "userProfile": "power_user",
+      "connectionTime": 34348.315875,
+      "fileOpenTime": 234.27704199999425,
+      "totalActions": 218,
+      "successfulActions": 213,
+      "failedActions": 5,
+      "averageActionLatency": 2933.8914933073384,
+      "p95ActionLatency": 94.50829200004227,
+      "p99ActionLatency": 120004.79000000004
+    },
+    {
+      "userId": 14,
+      "userProfile": "analyst",
+      "connectionTime": 66138.97350000001,
+      "fileOpenTime": 210.08804099999543,
+      "totalActions": 347,
+      "successfulActions": 345,
+      "failedActions": 2,
+      "averageActionLatency": 903.0660301527396,
+      "p95ActionLatency": 92.89445800008252,
+      "p99ActionLatency": 214.01975000021048
+    },
+    {
+      "userId": 15,
+      "userProfile": "explorer",
+      "connectionTime": 39145.0515,
+      "fileOpenTime": 221.1822919999977,
+      "totalActions": 512,
+      "successfulActions": 512,
+      "failedActions": 0,
+      "averageActionLatency": 87.11247461718867,
+      "p95ActionLatency": 38.79033400001936,
+      "p99ActionLatency": 171.4047919998411
+    },
+    {
+      "userId": 16,
+      "userProfile": "analyst",
+      "connectionTime": 68723.181458,
+      "fileOpenTime": 232.11987500000396,
+      "totalActions": 322,
+      "successfulActions": 318,
+      "failedActions": 4,
+      "averageActionLatency": 1723.8767618788702,
+      "p95ActionLatency": 94.70129200001247,
+      "p99ActionLatency": 120005.22062500007
+    },
+    {
+      "userId": 17,
+      "userProfile": "explorer",
+      "connectionTime": 43939.73375,
+      "fileOpenTime": 298.3585830000011,
+      "totalActions": 543,
+      "successfulActions": 543,
+      "failedActions": 0,
+      "averageActionLatency": 90.05481536832224,
+      "p95ActionLatency": 21.145375000021886,
+      "p99ActionLatency": 113.86779100005515
+    },
+    {
+      "userId": 18,
+      "userProfile": "power_user",
+      "connectionTime": 70732.41879200001,
+      "fileOpenTime": 232.22400000000198,
+      "totalActions": 259,
+      "successfulActions": 254,
+      "failedActions": 5,
+      "averageActionLatency": 2614.044072841699,
+      "p95ActionLatency": 111.6146670000162,
+      "p99ActionLatency": 120005.71641699993
+    },
+    {
+      "userId": 19,
+      "userProfile": "analyst",
+      "connectionTime": 49798.660082999995,
+      "fileOpenTime": 205.4589580000029,
+      "totalActions": 284,
+      "successfulActions": 281,
+      "failedActions": 3,
+      "averageActionLatency": 1459.4046593028208,
+      "p95ActionLatency": 92.68737499997951,
+      "p99ActionLatency": 120003.61575000011
+    },
+    {
+      "userId": 20,
+      "userProfile": "power_user",
+      "connectionTime": 51473.834625,
+      "fileOpenTime": 234.44920800000546,
+      "totalActions": 233,
+      "successfulActions": 228,
+      "failedActions": 5,
+      "averageActionLatency": 2819.964643270391,
+      "p95ActionLatency": 97.1128749998752,
+      "p99ActionLatency": 120005.416416
+    }
+  ]
+}

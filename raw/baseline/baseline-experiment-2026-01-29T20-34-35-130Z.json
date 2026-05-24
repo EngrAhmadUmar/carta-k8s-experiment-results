@@ -1,0 +1,104 @@
+{
+  "experimentName": "Baseline Connection Storm",
+  "timestamp": "2026-01-29T20:34:35.127Z",
+  "concurrentUsers": 10,
+  "successRate": 100,
+  "resultsPerUser": [
+    {
+      "userId": 1,
+      "connection_latency_ms": 13815.094375,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 842.8138330000002,
+      "success": true
+    },
+    {
+      "userId": 2,
+      "connection_latency_ms": 36166.407291999996,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 605.7802500000034,
+      "success": true
+    },
+    {
+      "userId": 3,
+      "connection_latency_ms": 15591.695584,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 484.62533299999996,
+      "success": true
+    },
+    {
+      "userId": 4,
+      "connection_latency_ms": 36619.865290999995,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 5151.705542000003,
+      "success": true
+    },
+    {
+      "userId": 5,
+      "connection_latency_ms": 36449.051958,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 4433.896541999995,
+      "success": true
+    },
+    {
+      "userId": 6,
+      "connection_latency_ms": 36920.263875000004,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 734.7087910000046,
+      "success": true
+    },
+    {
+      "userId": 7,
+      "connection_latency_ms": 48151.936167,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 647.7806669999991,
+      "success": true
+    },
+    {
+      "userId": 8,
+      "connection_latency_ms": 49158.126458,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 687.2816250000033,
+      "success": true
+    },
+    {
+      "userId": 9,
+      "connection_latency_ms": 36799.829999999994,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 655.7463330000028,
+      "success": true
+    },
+    {
+      "userId": 10,
+      "connection_latency_ms": 36933.084167,
+      "session_ready_latency_ms": 0,
+      "file_open_latency_ms": 645.9902500000026,
+      "success": true
+    }
+  ],
+  "summaryStatistics": {
+    "connection_latency_ms": {
+      "avg": 34660.535516699994,
+      "min": 13815.094375,
+      "max": 49158.126458,
+      "p50": 36619.865290999995,
+      "p95": 49158.126458,
+      "p99": 49158.126458
+    },
+    "session_ready_latency_ms": {
+      "avg": 0,
+      "min": 0,
+      "max": 0,
+      "p50": 0,
+      "p95": 0,
+      "p99": 0
+    },
+    "file_open_latency_ms": {
+      "avg": 1489.0329166000015,
+      "min": 484.62533299999996,
+      "max": 5151.705542000003,
+      "p50": 655.7463330000028,
+      "p95": 5151.705542000003,
+      "p99": 5151.705542000003
+    }
+  }
+}

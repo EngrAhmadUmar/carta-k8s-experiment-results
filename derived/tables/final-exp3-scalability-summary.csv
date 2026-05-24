@@ -1,0 +1,6 @@
+requestedUsers,connectedUsers,droppedUsers,admissionRate,totalActions,successfulActions,failedActions,successRate,avgLatencyMs,p95LatencyMs,p99LatencyMs,durationMs,file
+5,5,0,100.0,12028,12028,0,100,31.24335367492463,67.10370799992234,361.18004199990537,1525925.7885830002,/Users/lostsk1/ICD-RxJS/multi-node-results/experiment-3/experiment-3-resource-optimization-2026-04-22T17-54-56-517Z.json
+10,9,1,90.0,22268,22267,1,99.99550925094306,15.37969723392339,28.248374999966472,41.78020799998194,1539504.006625,/Users/lostsk1/ICD-RxJS/multi-node-results/experiment-3/experiment-3-resource-optimization-2026-04-22T18-25-11-664Z.json
+15,15,0,100.0,37135,37135,0,100,20.310269937363525,28.219291000044905,48.6431670000311,1562375.221917,/Users/lostsk1/ICD-RxJS/multi-node-results/experiment-3/experiment-3-resource-optimization-2026-04-22T21-07-34-941Z.json
+20,20,0,100.0,49494,49494,0,100,25.04595547201686,28.15258300001733,90.5456669999985,1582084.337291,/Users/lostsk1/ICD-RxJS/multi-node-results/experiment-3/experiment-3-resource-optimization-2026-04-22T21-39-31-385Z.json
+30,22,8,73.3333,54575,54567,8,99.98534127347686,30.967653454163717,27.39312500000233,37.09195799997542,1609374.455334,/Users/lostsk1/ICD-RxJS/multi-node-results/experiment-3/experiment-3-resource-optimization-2026-04-22T22-11-06-417Z.json

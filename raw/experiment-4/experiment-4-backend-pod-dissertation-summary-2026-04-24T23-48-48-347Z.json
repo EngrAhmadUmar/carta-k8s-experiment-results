@@ -1,0 +1,25 @@
+{
+  "experiment": "Experiment 2 Part C: Resilience to Backend Pod Failure",
+  "timestamp": "2026-04-24T23:48:48.309Z",
+  "configuration": {
+    "concurrentUsers": 15,
+    "dataset": "HD163296_CO_2_1.fits",
+    "podsDeleted": 2,
+    "failureInjectionTimeMinutes": 5
+  },
+  "metrics": {
+    "timeToCreateAndReadyReplacementPodSeconds": "2.14",
+    "continuityOfAnalysisTask": {
+      "percentageOfTasksLost": "0.0",
+      "sessionContinuityRate": "100.0",
+      "sessionStateRecovery": false
+    },
+    "reconnectionSuccessRate": "0.0",
+    "averageReconnectionTimeMs": "0"
+  },
+  "performanceContext": {
+    "totalActions": 28230,
+    "successRate": "99.8",
+    "p99LatencyMs": "34"
+  }
+}

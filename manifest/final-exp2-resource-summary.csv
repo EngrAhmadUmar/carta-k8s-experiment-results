@@ -1,0 +1,13 @@
+profileName,label,cpuRequest,cpuLimit,memoryRequest,memoryLimit,n,success_mean,success_lo,success_hi,latency_mean,latency_lo,latency_hi,actions_cpu_mean,actions_cpu_lo,actions_cpu_hi,cpu_util_mean,cpu_util_lo,cpu_util_hi
+baseline-equal,"Baseline
+250/250m",250m,250m,256Mi,256Mi,3,93.8,93.7,93.8,6.5,5.7,7.3,829.0,744.0,913.0,9.9,4.2,15.5
+optimal-200m-192Mi,"Optimal
+200/1000m",200m,1000m,192Mi,1Gi,3,93.7,93.6,93.7,6.0,5.9,6.1,221.0,219.0,224.0,2.0,1.8,2.2
+intermediate-225m-224Mi,"Intermediate
+225/1000m",225m,1000m,224Mi,1Gi,3,93.7,93.7,93.7,6.0,5.9,6.2,222.0,222.0,222.0,2.4,1.0,3.8
+tight-200m-400m,"Tight
+200/400m",200m,400m,192Mi,384Mi,3,93.7,93.7,93.7,6.2,6.2,6.3,525.0,513.0,536.0,4.1,1.1,7.1
+moderate-200m-600m,"Moderate
+200/600m",200m,600m,192Mi,576Mi,3,93.7,93.6,93.8,6.2,6.0,6.4,356.0,324.0,387.0,4.0,2.1,6.0
+tight-250m-500m,"Tight-base
+250/500m",250m,500m,256Mi,512Mi,4,93.6,93.3,93.9,6.7,5.8,7.6,405.0,349.0,460.0,4.4,3.6,5.2

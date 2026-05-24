@@ -1,0 +1,33 @@
+{
+  "experimentName": "Baseline Connection Storm",
+  "timestamp": "2026-01-29T20:12:59.165Z",
+  "concurrentUsers": 10,
+  "successRate": null,
+  "resultsPerUser": [],
+  "summaryStatistics": {
+    "connection_latency_ms": {
+      "avg": 0,
+      "min": 0,
+      "max": 0,
+      "p50": 0,
+      "p95": 0,
+      "p99": 0
+    },
+    "session_ready_latency_ms": {
+      "avg": 0,
+      "min": 0,
+      "max": 0,
+      "p50": 0,
+      "p95": 0,
+      "p99": 0
+    },
+    "file_open_latency_ms": {
+      "avg": 0,
+      "min": 0,
+      "max": 0,
+      "p50": 0,
+      "p95": 0,
+      "p99": 0
+    }
+  }
+}
